@@ -1,3 +1,7 @@
+![SNU-Robot — Indoor Guide Robot](./snu_robot_banner.jpg)
+
+
+
 # Staged Development Plan for an Indoor Guide Robot - SNU Robot
 *(Inspired by the Intelligence Architecture of Robotic Vacuum Cleaners)*
 
